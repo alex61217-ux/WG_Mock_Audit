@@ -5,10 +5,18 @@ html[data-theme=blue]{--ink:#162c46;--accent:#215d92;--wash:#e9f2fa;--band:#102d
 html[data-theme=green]{--ink:#1c3528;--accent:#296443;--wash:#ecf3e8;--band:#193426;--edge:#a3c38f;--page:#f4f4ef;--radius:18px}
 body{background:var(--page);color:var(--ink)}header{background-color:var(--band);background-image:linear-gradient(90deg,var(--band) 5%,transparent 140%),var(--venue);background-size:cover;background-position:center 54%;border-bottom:5px solid var(--edge);padding-block:38px}header small{color:white}header h1{letter-spacing:.02em;text-shadow:0 2px 8px #14141490}.metric,article,details.guide{border-radius:var(--radius)}.metric{border-top:3px solid var(--edge);box-shadow:0 3px 10px #2020300d}.metric b,a,.tag{color:var(--accent)}.filter,.rules{background:var(--wash)}.rules{border-color:var(--accent)}.primary,button.primary{background:var(--band)}button:focus-visible,button:hover{background:var(--wash)}article details[open] summary{border-bottom:1px solid var(--edge);padding-bottom:8px}#coverInfo{margin:10px 0;background:white;padding:10px;border-radius:var(--radius)}#theme{border-color:var(--edge)}
 [hidden]{display:none!important}.oa-intro{padding:18px 0}.oa-intro h2{font-size:clamp(22px,4vw,32px);margin:0}.oa-intro p{margin:5px 0}.oa-upload h3,.oa-issue h3{margin:0 0 8px}#oa-status{color:var(--accent);white-space:pre-wrap}.oa-report{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 0}.oa-scroll{overflow:auto}.oa-scroll table{width:100%;border-collapse:collapse;background:white;font-size:14px}.oa-scroll th,.oa-scroll td{padding:9px;text-align:left;vertical-align:top;border-bottom:1px solid #ddd}.oa-scroll th{background:var(--wash)}.oa-red{color:#a32425;font-weight:700}.oa-zones{display:flex;gap:14px;flex-wrap:wrap}.oa-zones label{display:flex;align-items:center;gap:4px}.oa-zones input{width:auto;margin:0}.oa-photo{width:min(160px,100%);height:100px;object-fit:contain;display:block}.oa-nav{position:sticky;top:0;z-index:2;background:var(--page);padding:8px 0}.oa-switch{max-width:1050px;margin:12px auto 0;padding:0 18px}.oa-switch button{width:100%}#oa-official textarea{width:100%}@media print{.oa-switch,.oa-upload,.oa-nav,.oa-report button,#oa-official input[type=file],#oa-official button{display:none!important}.oa-scroll{overflow:visible}.oa-issue{break-inside:auto}.oa-photo{width:180px;height:130px}}.oa-heat{font-size:12px;min-width:42px;text-align:center!important}.oa-bad{background:#fbe0df;color:#971e1e}.oa-good{background:#d9f0e4;color:#155b39}.oa-none{background:#eee;color:#666}.oa-overdue{color:#a32425;font-weight:bold}.oa-scoreform{display:flex;flex-wrap:wrap;gap:8px;align-items:end}.oa-scoreform label{width:105px}.oa-scoreform button{margin-bottom:1px}.oa-progress{height:8px;border-radius:10px;overflow:hidden;background:#ddd}.oa-progress i{display:block;background:var(--accent);height:100%}#oa-storage{color:var(--accent)}.oa-review{padding:10px;border:1px solid var(--edge);border-radius:9px;background:var(--wash)}@media print{#oa-filters,#oa-manual,#oa-storage{display:none!important}}.oa-pdfpanel{border:1px solid #dce4ea;border-radius:13px;padding:14px;margin:16px 0;background:var(--wash)}.oa-pdfpanel h3{margin:0 0 4px}.oa-pdfpanel .fields{align-items:end;flex-wrap:wrap}.oa-inline-check{display:flex!important;align-items:center;gap:6px;white-space:normal}.oa-inline-check input{width:auto!important;margin:0}.oa-quick{display:grid;gap:7px;padding:8px 0 10px;border-top:1px solid var(--edge)}.oa-qrow{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}.oa-qrow button{font-size:14px;min-height:39px}.oa-qrow .primary{background:#1a684e;border-color:#1a684e;color:white}.oa-qstate{font-size:13px;color:#526674}.oa-qdone{color:#176a4a;font-weight:700}.oa-issue>details{margin-top:7px}.oa-issue>details>summary{font-size:13px;color:var(--muted,#526674)}.oa-issue h4{margin:0 0 3px;font-size:15px;line-height:1.5}.oa-note-preview{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;line-height:1.55;margin:4px 0 10px;color:var(--muted,#526674)}@media(max-width:600px){.oa-pdfpanel .fields{display:grid;grid-template-columns:1fr 1fr}.oa-pdfpanel button{grid-column:1/-1;width:100%}.oa-qrow button{flex-shrink:0}.oa-qrow{gap:6px}}@media print{.oa-pdfpanel,.oa-quick button{display:none!important}}</style>
-<header><small>WORLD GYM　／　板橋雙十店</small><h1>智能稽核與改善 · V2.2 正式版</h1></header><div class="oa-switch"><button class="primary" id="oa-toggle">正式稽核分析與改善</button></div><main id="oa-legacy"><div class="bar"><label>稽核輪次<select id="runs"></select></label><label>網站風格<select id="theme"><option value="gold">經典黑金</option><option value="blue">競技深藍</option><option value="green">森綠柔和</option></select></label><button id="newRun" class="primary">＋ 開新一輪</button><a href="https://monthly-calendar-eight.vercel.app/" target="_blank" rel="noopener">主管行事曆 ↗</a></div><details id="coverInfo"><summary>報告封面資料</summary><div class="fields"><label>稽核人員<input id="inspector" placeholder="姓名"></label><label>稽核日期<input id="auditDate" type="date"></label><label>開始時間<input id="auditStart" type="time"></label><label>結束時間<input id="auditEnd" type="time"></label></div></details><div id="message" role="alert"></div><div class="metrics" id="metrics"></div><details class="guide"><summary>計分方式、歷史權重與使用說明</summary><p>依雙十店 2026 年 7–9 月報告整理。展開項目後選擇歸屬，再輸入實得原始分；不適用請選 N/A。首次歸屬是建議值，可依店內規則調整。營運設備的個資獨立評估，跨部門 QR 等經理確認後再決定歸屬。</p><p>2022 年表列舊版權重：環境設備 45%、內部管理 30%、專業儀容 5%、顧客服務 20%。2026 年報告另列現場安全；現行營運部加權方式待確認。每項「練習占比」隨本輪已評分母更新。</p><p>練習分＝營運已評得分總和 ÷ 對應滿分總和 × 100。未評、其他部門、待確認、N/A 及僅供觀察項目不列入。報告未提供可核實的正式加權公式；90／95 比較僅供自評。未曾列出滿分的項目可記錄符合或缺失。歷史分數是分店原始紀錄。</p><p>每次離開欄位即儲存在目前瀏覽器。不同裝置用備份轉移。複查通過會保留初評分數；新一輪可重新評分。拍攝或從相簿加入照片後，可匯出內嵌照片的 HTML 報告，或列印為 PDF。兩者都使用目前篩選結果。完整備份包含所有輪次與照片。</p></details>
+<header><small>WORLD GYM　／　板橋雙十店</small><h1>智能稽核與改善 · V2.2.1 中央同步版</h1></header><div class="oa-switch"><button class="primary" id="oa-toggle">正式稽核分析與改善</button></div><main id="oa-legacy"><div class="bar"><label>稽核輪次<select id="runs"></select></label><label>網站風格<select id="theme"><option value="gold">經典黑金</option><option value="blue">競技深藍</option><option value="green">森綠柔和</option></select></label><button id="newRun" class="primary">＋ 開新一輪</button><a href="https://monthly-calendar-eight.vercel.app/" target="_blank" rel="noopener">主管行事曆 ↗</a></div><details id="coverInfo"><summary>報告封面資料</summary><div class="fields"><label>稽核人員<input id="inspector" placeholder="姓名"></label><label>稽核日期<input id="auditDate" type="date"></label><label>開始時間<input id="auditStart" type="time"></label><label>結束時間<input id="auditEnd" type="time"></label></div></details><div id="message" role="alert"></div><div class="metrics" id="metrics"></div><details class="guide"><summary>計分方式、歷史權重與使用說明</summary><p>依雙十店 2026 年 7–9 月報告整理。展開項目後選擇歸屬，再輸入實得原始分；不適用請選 N/A。首次歸屬是建議值，可依店內規則調整。營運設備的個資獨立評估，跨部門 QR 等經理確認後再決定歸屬。</p><p>2022 年表列舊版權重：環境設備 45%、內部管理 30%、專業儀容 5%、顧客服務 20%。2026 年報告另列現場安全；現行營運部加權方式待確認。每項「練習占比」隨本輪已評分母更新。</p><p>練習分＝營運已評得分總和 ÷ 對應滿分總和 × 100。未評、其他部門、待確認、N/A 及僅供觀察項目不列入。報告未提供可核實的正式加權公式；90／95 比較僅供自評。未曾列出滿分的項目可記錄符合或缺失。歷史分數是分店原始紀錄。</p><p>每次離開欄位即儲存在目前瀏覽器。不同裝置用備份轉移。複查通過會保留初評分數；新一輪可重新評分。拍攝或從相簿加入照片後，可匯出內嵌照片的 HTML 報告，或列印為 PDF。兩者都使用目前篩選結果。完整備份包含所有輪次與照片。</p></details>
 <div class="bar filter"><label>類別<select id="section"></select></label><label>顯示<select id="filter"><option>全部項目</option><option>待評</option><option>待經理確認</option><option>未結缺失</option><option>已複查</option><option>營運部</option></select></label><label>搜尋<input id="query" placeholder="項目、區域或代碼"></label></div><div id="list"></div><footer class="bar"><button id="photoReport" class="primary">匯出含照片報告（HTML）</button><button id="print">列印／存 PDF</button><button id="backup">匯出完整備份</button><label>還原備份<input type="file" id="restore" accept=".json"></label></footer></main>
 <main id="oa-official" hidden>
   <section class="oa-intro"><div><small>WORLD GYM · 板橋雙十店</small><h2>正式稽核分析暨缺失改善</h2><p id="oa-storage" role="status" class="note">正在確認本機儲存環境…</p><p>匯入公司正式報告，確認原始分數與缺失區域，再追蹤改善。</p></div></section>
+  <article class="oa-upload" id="audit-hub-panel">
+    <h3>中央營運指揮中心同步</h3>
+    <p>完成改善後自動更新主管行事曆。首次請使用個人主管行事曆的帳密登入，再按「立即同步」。只同步進度摘要，不傳送照片、原始報告或改善備註。</p>
+    <div class="bar"><button class="primary" id="audit-hub-login">連結行事曆帳號</button><button id="audit-hub-send" disabled>立即同步</button><button id="audit-hub-logout" disabled>中斷連結</button><label style="display:inline-flex;align-items:center;gap:6px"><input id="audit-hub-auto" type="checkbox" checked style="width:auto">已儲存的改善自動同步</label></div>
+    <p id="audit-hub-status" role="status" aria-live="polite">尚未連結中央指揮中心</p>
+    <form id="audit-hub-form" hidden style="margin:12px 0"><div class="fields"><label>行事曆電子郵件<input id="audit-hub-email" type="email" autocomplete="username" required></label><label>行事曆密碼<input id="audit-hub-password" type="password" autocomplete="current-password" required></label></div><div class="bar"><button class="primary" type="submit">登入</button><button type="button" id="audit-hub-cancel">取消</button></div></form>
+    <a href="https://monthly-calendar-eight.vercel.app/" target="_blank" rel="noopener">開啟主管行事曆</a>
+  </article>
   <article class="oa-upload"><h3>匯入正式稽核</h3><div class="fields">
     <label>指定稽核月份（選填）<input id="oa-import-month" type="month"></label><label>選擇 PDF<input id="oa-pdf" type="file" accept="application/pdf,.pdf"></label>
     <label>匯入稽核紀錄／備份<input id="oa-json" type="file" accept=".json,application/json"></label>
@@ -19,7 +27,7 @@ body{background:var(--page);color:var(--ink)}header{background-color:var(--band)
   <div id="oa-nav" class="bar oa-nav"><button data-view="work">當月改善</button><button data-view="history">歷史扣分與男女賓比較</button><button data-view="next">下月重點</button></div>
   <div id="oa-filters" class="bar filter"><label>搜尋稽核項目<input id="oa-query" placeholder="代碼、名稱或缺失"></label><label>改善狀態<select id="oa-state"><option value="all">全部</option><option>待改善</option><option>處理中</option><option>待複查</option><option>複查通過</option><option value="overdue">逾期未結</option></select></label><label class="oa-inline-check"><input type="checkbox" id="oa-include-notes"> 同時顯示未扣分備註</label></div><div id="oa-body"></div>
   <footer class="bar"><button id="oa-export">匯出目前分區 CSV</button><button id="oa-backup">備份正式稽核（含照片）</button><button id="oa-print">列印目前畫面</button></footer>
-  <p class="note">本正式版資料保存在目前瀏覽器（優先使用 IndexedDB）。請定期匯出備份；不同瀏覽器、網址或裝置需匯入備份。尚未連接公司 Firebase。分區扣分次數為該官方項目有扣分且涉及該區的月份數；跨區共用原始分數不進行推測分攤。</p>
+  <p class="note">本正式版資料保存在目前瀏覽器（優先使用 IndexedDB）。請定期匯出備份；不同瀏覽器、網址或裝置需匯入備份。中央同步僅傳送改善統計摘要至個人主管行事曆的 Firebase；正式報告與照片仍留在本機。分區扣分次數為該官方項目有扣分且涉及該區的月份數；跨區共用原始分數不進行推測分攤。</p>
 </main>
 
 <script>
@@ -383,11 +391,21 @@ try{
  active=reports.map(x=>x.month).sort().at(-1)||monthNow();
  setStorage(db?'本機 IndexedDB 已就緒（建議定期備份）':'本機相容儲存模式（照片容量較小，請定期備份）');
 }catch(e){blocked=true;active=monthNow();setStorage('儲存已鎖定：'+e.message+'。請先備份或換瀏覽器，避免覆寫。')}
+function auditHubSummary(){
+ if(blocked||dirty||pending)throw Error('本機資料尚未安全儲存，請稍後重試或先備份。');
+ const valid=n=>typeof n==='number'&&Number.isFinite(n);
+ return reports.filter(r=>/^20\d\d-\d\d$/.test(r.month)&&Array.isArray(r.rows)).sort((a,b)=>a.month.localeCompare(b.month)).map(r=>({
+ month:r.month,confirmed:!!r.confirmed,operation:valid(r.operation)?r.operation:null,score:valid(r.score)?r.score:null,
+ rows:r.rows.filter(x=>(valid(x.max)&&valid(x.earned)&&x.max>x.earned)||String(x.note||'').trim()).map(x=>({id:String(x.id),title:String(x.title||'').slice(0,180),loss:valid(x.max)&&valid(x.earned)?Math.max(0,x.max-x.earned):0,zones:(x.zones||[]).map(z=>({zone:String(z),status:String(x.tasks?.[z]?.status||'待改善'),due:String(x.tasks?.[z]?.due||'')}))}))
+ }));
+}
+window.wgAuditHubSummary=auditHubSummary;
+function auditHubSaved(){window.dispatchEvent(new Event('wg-audit-committed'))}
 function save(){
  if(blocked){dirty=true;status('目前儲存已鎖定，請立即匯出備份。');return false}
- if(!db){try{localStorage.setItem(key,JSON.stringify(reports));dirty=false;return true}catch{dirty=true;status('儲存失敗（可能是照片容量過大），請立即匯出 JSON 備份。');return false}}
+ if(!db){try{localStorage.setItem(key,JSON.stringify(reports));dirty=false;auditHubSaved();return true}catch{dirty=true;status('儲存失敗（可能是照片容量過大），請立即匯出 JSON 備份。');return false}}
  let snapshot=JSON.parse(JSON.stringify(reports));pending++;dirty=true;setStorage('儲存中…');
- busySave=busySave.then(async()=>{if(blocked)throw Error('儲存已鎖定');await writeStore(snapshot)}).then(()=>{pending--;if(!pending){dirty=false;setStorage('本機已儲存 '+new Date().toLocaleTimeString('zh-TW'))}}).catch(e=>{pending=Math.max(0,pending-1);blocked=true;dirty=true;setStorage('儲存失敗：'+e.message);status('請立即匯出 JSON 備份。')});
+ busySave=busySave.then(async()=>{if(blocked)throw Error('儲存已鎖定');await writeStore(snapshot)}).then(()=>{pending--;if(!pending){dirty=false;setStorage('本機已儲存 '+new Date().toLocaleTimeString('zh-TW'));auditHubSaved()}}).catch(e=>{pending=Math.max(0,pending-1);blocked=true;dirty=true;setStorage('儲存失敗：'+e.message);status('請立即匯出 JSON 備份。')});
  return true
 }
 function current(){return reports.find(r=>r.month===active)}
@@ -699,4 +717,73 @@ document.getElementById('oa-print').onclick=()=>{const closed=[...document.query
    END OF TERMS AND CONDITIONS
 
 -->
+
+<script type="module" id="wg-audit-hub-bridge">
+const cfg={"apiKey":"AIzaSyB0Hf0zF7Fw3S8RbCvGs6zqsjrq9Aksjo8","authDomain":"monthly-calendar-1be99.firebaseapp.com","projectId":"monthly-calendar-1be99","appId":"1:144456008991:web:37c18b393bba990f185c2a","messagingSenderId":"144456008991"}, owner="9oOyvnCE9NRNMbK21UAvIj369Nh1";
+const $=id=>document.getElementById('audit-hub-'+id);
+const message=t=>{$('status').textContent=t};
+const current=()=>{if(typeof window.wgAuditHubSummary!=='function')throw Error('正式稽核資料仍在載入，請稍後再試。');return window.wgAuditHubSummary()};
+const fingerprint=month=>JSON.stringify(month);
+let auth,fs,db,app,boot,baseline=new Map(),busy=false,queued=false,timer=null,ready=false;
+function controls(){const linked=auth?.currentUser?.uid===owner;$('send').disabled=!linked||busy;$('logout').disabled=!linked||busy;$('login').disabled=!!linked||busy;}
+function setBaseline(months){baseline=new Map(months.map(m=>[m.month,fingerprint(m)]))}
+function selected(months,manual){return manual?months:months.filter(m=>baseline.get(m.month)!==fingerprint(m))}
+function textProgress(months){const m=months.at(-1);if(!m)return '';const zones=m.rows.flatMap(r=>r.zones);return '｜'+m.month+' 已完成 '+zones.filter(z=>z.status==='複查通過').length+'/'+zones.length+'（含待確認缺失）'}
+async function setup(){
+ if(boot)return boot;
+ boot=(async()=>{
+  const [A,U,F]=await Promise.all([import('https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js'),import('https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js'),import('https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js')]);
+  app=A.initializeApp(cfg,'audit-hub20');fs=F;auth=U.getAuth(app);db=F.getFirestore(app);
+  await U.setPersistence(auth,U.browserLocalPersistence);
+  await new Promise((resolve,reject)=>{let first=true;U.onAuthStateChanged(auth,async user=>{
+   ready=!!user&&user.uid===owner;
+   if(user&&!ready){message('這不是個人主管行事曆授權帳號。');await U.signOut(auth);}
+   else if(ready){try{setBaseline(current())}catch{}message('已連結中央指揮中心；請按「立即同步」送出目前改善進度。');$('form').hidden=true;}
+   else{baseline.clear();message('尚未連結中央指揮中心');}
+   controls();if(first){first=false;resolve();}
+  },reject)});
+  return U;
+ })().catch(e=>{boot=null;throw e});
+ return boot;
+}
+async function sync(manual=false){
+ if(!ready||auth?.currentUser?.uid!==owner){if(manual)message('請先連結個人主管行事曆帳號。');return;}
+ if(busy){queued=true;return;}
+ busy=true;controls();
+ try{
+  const months=current(), changes=selected(months,manual);
+  if(!changes.length){if(manual)message('本機沒有正式稽核報告可同步，請先匯入或還原備份。');return;}
+  message('正在同步中央改善進度…');
+  const ref=fs.doc(db,'users',owner,'hub20','auditSummary');
+  const now=new Date().toISOString();
+  await fs.runTransaction(db,async tx=>{
+   const old=await tx.get(ref), data=old.exists()?old.data():{};
+   const prev=Array.isArray(data.months)?data.months:[];
+   const byMonth=new Map(prev.filter(m=>m&&typeof m.month==='string').map(m=>[m.month,m]));
+   for(const m of changes)byMonth.set(m.month,m);
+   tx.set(ref,{months:[...byMonth.values()].sort((a,b)=>a.month.localeCompare(b.month)),updatedAt:now},{merge:true});
+  });
+  for(const m of changes)baseline.set(m.month,fingerprint(m));
+  message('已同步 '+new Date().toLocaleString('zh-TW',{timeZone:'Asia/Taipei'})+textProgress(months)+'。請在主管行事曆重新整理。');
+ }catch(e){message('中央同步未完成：'+(e?.message||String(e))+'；本機改善紀錄不受影響，可按立即同步重試。')}
+ finally{busy=false;controls();if(queued){queued=false;if($('auto').checked)schedule()}}
+}
+function schedule(){clearTimeout(timer);timer=setTimeout(()=>sync(false),1200)}
+window.addEventListener('wg-audit-committed',()=>{if(ready&&$('auto').checked)schedule();else if(ready)message('本機改善已儲存，尚未同步中央；請按立即同步。')});
+$('login').onclick=()=>{$('form').hidden=false;$('email').focus()};
+$('cancel').onclick=()=>{$('form').hidden=true;$('password').value=''};
+$('auto').onchange=()=>{try{localStorage.setItem('wg.audit.hub20.auto',$('auto').checked?'1':'0')}catch{}if($('auto').checked&&ready)schedule()};
+try{$('auto').checked=localStorage.getItem('wg.audit.hub20.auto')!=='0'}catch{}
+$('form').onsubmit=async e=>{
+ e.preventDefault();const email=$('email').value.trim(), password=$('password').value;$('password').value='';busy=true;controls();
+ try{const U=await setup();const cred=await U.signInWithEmailAndPassword(auth,email,password);
+ if(cred.user.uid!==owner){await U.signOut(auth);throw Error('此帳號不是已授權的個人主管行事曆帳號。')}
+ ready=true;setBaseline(current());$('form').hidden=true;message('已登入，請按「立即同步」。');
+ }catch(e){message('登入失敗：'+(e?.message||String(e)))}
+ finally{busy=false;controls()}
+};
+$('send').onclick=()=>sync(true);
+$('logout').onclick=async()=>{try{const U=await setup();await U.signOut(auth);ready=false;clearTimeout(timer);message('已中斷中央連結，本機稽核紀錄不受影響。')}catch(e){message('登出失敗：'+e.message)}finally{controls()}};
+setup().catch(e=>message('中央同步模組尚未連線：'+e.message+'；仍可正常操作本機稽核。'));
+</script>
 </html>
